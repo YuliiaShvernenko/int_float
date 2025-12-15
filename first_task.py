@@ -1,2 +1,2 @@
-first_number = int(input('Write number:'))
-print('Square of your number is', first_number ** 2)
+number = int(input('Write a number:'))
+print('Square of your number is', number ** 2)
