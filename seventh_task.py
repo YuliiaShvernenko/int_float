@@ -1,0 +1,8 @@
+main_number = int(input('Write a 4-digit number:'))
+number_1, number_1_1  = divmod(main_number, 10)
+number_2, number_2_2  = divmod(number_1, 10)
+number_3_3, number_4_4 = divmod(number_2, 10)
+print(number_3_3)
+print(number_4_4)
+print(number_2_2)
+print(number_1_1)
